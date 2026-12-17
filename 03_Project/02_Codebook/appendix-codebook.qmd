@@ -1,0 +1,175 @@
+# Codebooks for: <your study's short title>
+
+**Author:** <Corrine Jones>
+**Version:** draft 2
+**Date:** <2026-12-17>
+
+
+
+
+### CODEBOOK 1: TIKTOK/VIDEO CODEBOOK
+
+**Study overview** 
+This study will ask the question: How do trending songs used in TikTok videos impact top streaming songs on Spotify. The aim is to see how the mode of usage of these songs and capitalization of trends in short-form content can directly impact song streaming numbers. 120 TikTok videos and 40 top streaming Spotify songs will be analyzed across a four month scope: from June 1st of 2026, through September 30th of 2026. This codebook will measure the TikTok videos and their variables.
+
+**Unit of analysis**
+1 TikTok video, not a stitch, repost, or reply video, using a sound of a top streaming Spotify song, posted between June 1st of 2026, through September 30th of 2026. Every variable below is coded on the video.
+
+
+
+## Variables: 
+
+# Variable 1: view_count
+**Conceptual Definition & Source:** How many views each video using a selected top song receives, to capture and reflect the virality these videos achieve. “A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify.” By Ta, Na; Jiao, Fang; Lin, Cong; Shen, Cuihua. 2026
+
+**Operational Definition:** Using the list of 40 songs as a reference, go on TikTok and search for the song. Ensure that all videos found fall in the 4 month scope using filtering features on the app, and filtering by date (as well as checking date posted information on individual videos). Look at top performing videos under this sound (based on view count), record view counts of these videos, this is the added number that will reflect the success of a video. Divide the number of videos compiled by the number of songs used in the study (120/40 = 3), and find 3 videos relating to each song.
+
+**Level of Measurement:** Ratio - TikTok views have a true zero, it is not possible for a video to have negative or below zero views. There are also equal intervals present between numbers of views.
+
+**Coded Values:** The number of views shown on the video, recorded as a whole number.
+
+**Edge-Case Decision Rules:** 
+1. Like count will often show first when looking through videos. Although that is an indicator of performance, ensure that view count is compared between top performing videos with the same sound to find those with the most views for videos posted within the month.	
+2. TikTok shortens numbers. Record those numbers in their entirety. (Ex: 34.8k recorded as 34,800. 8.7M recorded as 8,700,000).	
+3. Record all view counts on the same day/week to eliminate chances for view counts to increase. All view counts for this study were recorded on October 29th, 2026.
+
+
+# Variable 2: mode_of_usage
+**Conceptual Definition & Source:** How a song is used in a TikTok video, whether this usage is as a background audio, dance trend audio, lip-sync audio, or edit audio. ““Music Is Just Right There on Social Media!”: Discovering, Exploring, and Incorporating Songs Across Platforms..” Siles, Ignacio; Valerio- Alfaro, Luciana; Arriagada, Arturo. 2024
+
+**Operational Definition:** Using the 120 TikTok videos compiled, record how the song was used in the video. Reference hashtags in videos if more clarity is needed to determine mode of usage. Use 1 if a song is used as a lip-sync audio. Use 2 if the song is used as a background audio. Use 3 if the song is used as an edit audio. Use 4 if the song is used as a dance trend audio.
+
+**Level of Measurement:** Nominal - each category is named and has no order or ranking.
+
+**Coded Values:** 1 = song is used as a lip-sync audio. 2 = song is used as a background audio. 3 = song is used as an edit audio. 4 = song is used as a dance trend audio. (Change made on 2026/12/17: No more coded value of 5, it is irrelevant to the study).
+
+**Edge-Case Decision Rules:** 
+1. If a song is being used in more than one in a video, classification should be based on the most obvious, primary usage of the audio. Referring to hashtags, descriptions, and comments can be helpful in indicating what kind of video it is.	
+2. The official audio upload must be the one present in the video. Any TikTok showing that an “unofficial” or “original” sound is being used, even though the song is present somewhere in it, then it is not a usable variable.
+3. TikTok's with lyrics or transitions as the main focus can be referred to the “edit” category, and classified with 3.
+(Change made on 2026/12/17: Original edge-case decision about coded value 5 deleted due to irrelevancy.)
+
+
+# Variable 3: date_posted 
+**Definition:** When a TikTok used in the study was posted, within the 4 month scope. Written as YYYY-MM-DD.
+
+
+# Variable 4: caption 
+**Definition:** What the caption of a TikTok used in the study contains, including mentions and hashtags. Emojis are written out in brackets [], mentions begin with an @, comments are contained by quotation marks“”.	
+
+
+# Variable 5: song_id 
+Transferred over from the song codebook, connects the two. References the song used in the 120 TikTok videos. 40 chart rankings total, 19 different songs in that 40.	
+
+
+## Linking the Codebooks:
+**Key Variable: song_id:** The number (1-19) given to each song (40 song-month spots, 19 songs within those spots) to identify what the title is. This number repeats when the same songs show up on the top 10 a given month in the 4 month scope. That same number is given to the same song each time it appears on the list.
+
+**How Many to How Many:** 1 song in the monthly top 10 to 3 TikTok's posted with that song within the same month. When a song carries over into the next month’s top ten, 3 more TikTok's are found for it. That gives us 40 song chart spots, 120 TikTok's total.
+
+**Records that Don't Match:** If an item has no partner in the other source, keep it and indicate an error. Every item should have a partner in the other source.
+
+
+## Decision rules for the whole codebook:
+1. If video posts are in between modes of usage, give it one value that best fits, add a note in the coding notes section if it’s a close call. Look at these close calls at the end, reevaluate mode of usage once edge-case decisions have been more refined, giving a more clear indication of what classification said video would fall under.
+2. If a video has no caption, leave caption section blank and use coding notes to indicate why the spot was left empty with “no caption.”
+3. If a video is listed under a song in this study, but says “contains:” when the videos is clicked on that likely means it has been remixed, sped-up, slowed-down, or altered. This would count as a different song.
+
+
+## Examples:
+|Variable and Value:|Examples from Material|
+|Variable 1|(For video id 1, view count shown as 17.5M, recorded as 17,500,000) … (For video id 106, view count shown as 431.6K, recorded as 431,600)|
+|Variable 2, Value 1|(In video id 29, creator is mouthing along to song lyrics to the camera) … (In video id 34, creator is mouthing the chorus of a song to the camera) … (In video id 52, creator is running through a field while mouthing lyrics to a song) 1=song used as a lip sync audio.|
+|Variable 2, Value 2|(In video id 1, creator pours water into cup as music plays as background music) … (In video id 2, creator shows a nail tutorial, the music is playing in the background of the tutorial) … (In video id 7, creator is showing the process of filming an ad, music is in the background as they film). 2=song used as background audio.|
+|Variable 2, Value 3|(In video id 5, music is featured in an animation edit made by a creator) … (In video id 12, the music is integrated into an edit of pictures of a member of a band, with lyrics overlapping) … (In video id 73, the music is integrated into an edit for a newly released movie, the clips are synched to the beat.) 3=song used as an edit audio.|
+|Variable 2, Value 4|(In video id 117, two creators do a trending dance to a song.) … (in video id 91, a creator does a dance trend to a song) … (In video id 42, creators do another iteration of a dance trend they created) 4=song used as dance trend audio.|
+|Variable 3|(TikTok posted on 6/21, recorded as 2026-06-21) … (TikTok posted on 6/25, recorded as 2026-06-25)|
+|Variable 4|(TikTok has no caption, recorded in the coder notes as “no caption”) … (TikTok caption is present, recorded as such: ““BILLIE JEAN [dancing man] #dance #mj #fyp”)|
+|Variable 5|(Song is titled “hate that i made you love me” and is the first song on our first chart, the id is 1) … (Song is titled “Loser,” and is the 13th song featured on the top 10 charts and included in this study, the id is 13)|
+
+
+
+
+### CODEBOOK 2: SPOTIFY/SONG CODEBOOK
+
+**Study overview**
+This study will ask the question: How do trending songs used in TikTok videos impact top streaming songs on Spotify. The aim is to see how the mode of usage of these songs and capitalization of trends in short-form content can directly impact song streaming numbers. 120 TikTok videos and 40 top streaming Spotify songs will be analyzed across a four month scope: from June 1st of 2026, through September 30th of 2026. This codebook will measure the 40 Spotify chart rankings, the songs those rankings apply to, and their variables.
+
+**Unit of analysis**
+1 top streaming song on Spotify, within the top 10 of each month from June 1st of 2026, through September 30th of 2026. Every variable below is coded on the song.
+
+
+
+## Variables: 
+
+# Variable 1: monthly_streams
+**Conceptual Definition & Source:** The amount of streams a compiled amount of selected songs received, captured on one platform, for one month within the 4 month scope. “A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify.” By Ta, Na; Jiao, Fang; Lin, Cong; Shen, Cuihua. 2026.
+
+**Operational Definition:** Using Spotifycharts.com streaming numbers can be determined by daily or weekly streams. Go to Spotify charts, view each day within the month and record the streaming numbers for the top 10 songs of the month (the top 10 you’ve compiled at the end of the month, not the top 10 that changes per day.) Total all of the daily streaming numbers for these songs for the 30 or 31 days, record that total number for each song. Do this for each month (June, July, August, September).
+
+**Level of Measurement:** Ratio - Spotify streams have a true zero, it is not possible for a song to have negative or below zero streams. There are also equal intervals present between numbers of streams.
+
+**Coded Values:** The number of streams each song used in the study receives for the month it appears on the top 10, recorded as a whole number.
+
+**Edge-Case Decision Rules:** 
+N/A
+
+
+# Variable 2: chart_rank
+**Conceptual Definition & Source:** Top songs on Spotify per month ranked from 1-10 on the charts. Averaged from daily top streamed songs within each month. “A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify.” By Ta, Na; Jiao, Fang; Lin, Cong; Shen, Cuihua. 2026.
+
+**Operational Definition:** Using Spotify Charts, an extension of Spotify, go to the homepage, and in the upper left, select your region as “global.” Once this is selected, find “daily top global song” on the homepage, select that. Once on that chart, click the drop down that reads the current date. From there, click the first date of every month, download the CSV, and compile the top 10 from the list. Do this for every day in the month, and using AI assist, average out and find the top 10 for the month by assigning point totals to each song based on where it appears on the chart for the day. (Ex: 10 points for a song at number 1, 9 for a song at number 2, etc). Organize final point totals by highest to lowest. That’s the top 10 for the month. Repeat for the next 3 months.
+
+**Level of Measurement:** Ordinal - there is a ranking, and the order these songs are in is meaningful to the study, the number is based on the success of the song and the streaming numbers tied to them. But, the difference between these ranks isn’t equal.
+
+**Coded Values:** 1 = first song on chart. 2 = second song on chart. 3 = third song on chart. 4 = fourth song on chart. 5 = fifth song on chart. 6 = sixth song on chart. 7 = seventh song on chart. 8 = eighth song on chart. 9 = ninth song on chart. 10 = tenth song on chart.
+
+**Edge-Case Decision Rules:** 
+1. If a song shows up more than once on the charts but within different months, change the rank number accordingly (1-10), while still maintaining the same identifying number for the song.
+2. If using AI assist to average out top 10 per month, ensure that addition of the point values and the organization of the songs are consistently being reevaluated and checked for correctness.
+
+
+# Variable 3: month_on_chart 
+**Definition:** When a song appeared in the top 10 charts within the 4 month scope. Written as YYYY-MM. Songs might repeat, ID and year stays the same, month will change.
+
+
+# Variable 4: artist 
+**Definition:** Who is the artist behind the song, an identifier to match song with artist. Can clear up confusion if song titles are similar. Artist names are written as they are seen, if there is more than one artist on the track, indicate that with a comma, followed by artist names.	
+
+
+## Linking the Codebooks:
+**Key Variable: song_id:** The number (1-19) given to each song (40 song-month spots, 19 songs within those spots) to identify what the title is. This number repeats when the same songs show up on the top 10 a given month in the 4 month scope. That same number is given to the same song each time it appears on the list.
+
+**How Many to How Many:** 1 song in the monthly top 10 to 3 TikTok's posted with that song within the same month. When a song carries over into the next month’s top ten, 3 more TikTok's are found for it. That gives us 40 song chart spots, 120 TikTok's total.
+
+**Records that Don't Match:** If an item has no partner in the other source, keep it and indicate an error. Every item should have a partner in the other source.
+
+
+## Decision rules for the whole codebook: 
+1. If a song appears more than once (as an EP, single release, or release from an album), check that the records you are looking at represent separate entries or are duplicates before adding/taking the data away from what you’ve compiled.
+2. Monthly streaming numbers are not available without paying to access it. Once the top 10 songs for each month have been averaged, compile the daily streaming numbers for every day within the month, even if the song is not in the top 10 for each days. You should have 30 or 31 numbers per month, for ten songs. Add them together for each song to find total monthly streams.
+3. Once streaming numbers are found, use those to reevaluate monthly top 10. If any songs lower on the chart have higher monthly streaming numbers but are lower on your averaged chart, reorganize by streaming numbers (highest to lowest).
+
+
+## Examples:
+|Variable and Value:|Examples from Material|
+|Variable 1|(For song id 1 in month 2026-06, monthly streams is recorded as 159,369,396) … (For song id 1 in month 2026-07, monthly streams is recorded as 126,040,404)|
+|Variable 2, Value 1|(Song id 1 is number 1 on the chart for 2026-06) … (Song id 10 is number 1 on the chart for 2026-07) … (Song id 10 is number 1 on the chart again but for 2026-08) 1=first song on chart.|
+|Variable 2, Value 2|(Song id 1 is number 2 on the chart for 2026-07) … (Song id 2 is number 2 on the chart for 2026-06) … (Song id 3 is number 2 on the chart for 2026-08) 2=second song on chart.|
+|Variable 2, Value 3|(Song id 1 is number 3 on the chart for 2026-08) … (Song id 3 is number 3 on the chart for 2026-06) … (Song id 3 is number 1 on the chart again but for 2026-07) 3=third song on chart.|
+|Variable 2, Value 4|(Song id 4 is number 4 on the chart for 2026-06) … (Song id 2 is number 4 on the chart for 2026-07) … (Song id 8 is number 4 on the chart for 2026-08) 4=fourth song on chart.|
+|Variable 2, Value 5|(Song id 5 is number 5 on the chart for 2026-06) … (Song id 8 is number 5 on the chart for 2026-07) … (Song id 13 is number 5 on the chart for 2026-08) 5=fifth song on chart.|
+|Variable 2, Value 6|(Song id 6 is number 6 on the chart for 2026-06) … (Song id 6 is number 6 on the chart again but for 2026-07) … (Song id 12 is number 6 on the chart for 2026-08) 6=sixth song on chart.|
+|Variable 2, Value 7|(Song id 7 is number 7 on the chart for 2026-06) … (Song id 4 is number 7 on the chart for 2026-07) … (Song id 14 is number 7 on the chart for 2026-08) 7=seventh song on chart.|
+|Variable 2, Value 8|(Song id 8 is number 8 on the chart for 2026-06) … (Song id 9 is number 8 on the chart for 2026-07) … (Song id 6 is number 8 on the chart for 2026-08) 8=eighth song on chart.|
+|Variable 2, Value 9|(Song id 9 is number 9 on the chart for 2026-06) … (Song id 11 is number 9 on the chart for 2026-07) … (Song id 15 is number 9 on the chart for 2026-08) 9=ninth song on chart.|
+|Variable 2, Value 10|(Song id 10 is number 10 on the chart for 2026-06) … (Song id 12 is number 10 on the chart for 2026-07) … (Song id 16 is number 10 on the chart for 2026-08) 10=tenth song on chart.|
+|Variable 3|(Song id 15 appears in the top 10 during the month of August, the date is recorded as 2026-08) … (Song id 19 appears during the month of September, the date is recorded as 2026-09)|
+|Variable 4|(Song id 2 is by the artist Michael Jackson) … (Song id 10 is by more than one artist, so is recorded with commas: Shakira, Burna Boy)|
+|Variable 5|(Song is titled “hate that i made you love me” and is the first song on our first chart, the id is 1) … (Song is titled “Loser,” and is the 13th song featured on the top 10 charts and included in this study, the id is 13)|
+
+
+## Single-coder note 
+**Paragraph 1:** For this study, I am the only coder involved. Every reliability claim is about my own consistency and ability to find and compile data, as well as integrate it into code. The data I provide is hand compiled and coded, drawn from resources named in the codebooks. Sample coding will be done once, and then 48 hours later it will be done again. Percent agreement per variable will be reported. 
+**Paragraph 2:** Spotify monthly_streams are directly copied from the platform, TikTok mode_of_usage values take a call of judgement to determine where it belongs, a re-coding check should be implemented to ensure no confusion. I plan to freeze the codebook before the full pass and log every later change with its date and reason if needed, as to not stray from the core concept and ensure I don’t confuse myself with past rules and new changes to them. I plan to keep an ambiguous-case memo and will settle each case against the written rule instead of by feel. Now that I have assigned values to each video based on “feel,” there should be no chance for that to change, as edge case rules have been updated to clearly state what each category of video is explicitly defined as. 
+**Paragraph 3:** If I had a second coder present for this study, the 120 TikTok videos would be double-coded to ensure everything is correct. I would train the coder with 30 videos outside of the study, each using songs involved in the study to allow them to make their own judgement calls. I would then encourage them to reevaluate, this time following the edge-case rules that apply to mode_of_usage. Mode_of_usage is the finding that is most at risk and likely to be disagreed with. I am using my own personal judgement, alongside the edge case rules to decide what classification these given TikTok's will receive based upon how they’re used. If someone is both dancing and lip syncing to a song, another coder and I might decide upon how it is classified—as the type of dancing they’re doing and how much they’re mouthing might be differing determining factors for two different people.
