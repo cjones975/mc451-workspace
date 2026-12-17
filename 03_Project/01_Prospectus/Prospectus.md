@@ -1,4 +1,4 @@
-#TikTok trends vs. Spotify streaming numbers: how trends and mode of usage determine virality.#
+#H1 TikTok trends vs. Spotify streaming numbers: how trends and mode of usage determine virality.
 
 **Research Questions:**
 RQ1: How do trending songs used in TikTok videos impact top streaming songs on Spotify, from beginning of June through end of September 2026?
@@ -16,4 +16,5 @@ I’ll code 120 TikTok videos (unit of analysis), with 40 top charting songs str
 **Expected Contribution:**
 Everyday users of social media, TikTok, & music listeners, will be able to learn how the way of using a song in media contributes to how streaming numbers are reflected. This study intends to inform about how creators utilize different genres of videos/trending songs, and how artists/Spotify can gain from that utilization.
 
-Rough Timeline: By (Definitions Practice - Oct 13), I’ll have the 40 songs mentioned, 120 videos by (Codebook and Qualitative memo - Oct 24). By (Sampling Plan and Pilot - Nov 6) I’ll begin coding. By (Describing Data - Nov 13), I’ll have enough data coded & compiled to inference, as well as a rough outline/starting point for the White Paper, which will be completed by December 18. 
+**Rough Timeline:**
+By (Definitions Practice - Oct 13), I’ll have the 40 songs mentioned, 120 videos by (Codebook and Qualitative memo - Oct 24). By (Sampling Plan and Pilot - Nov 6) I’ll begin coding. By (Describing Data - Nov 13), I’ll have enough data coded & compiled to inference, as well as a rough outline/starting point for the White Paper, which will be completed by December 18. 
