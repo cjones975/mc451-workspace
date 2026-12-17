@@ -1,4 +1,4 @@
-#H1 TikTok trends vs. Spotify streaming numbers: how trends and mode of usage determine virality.
+# TikTok trends vs. Spotify streaming numbers: how trends and mode of usage determine virality.
 
 **Research Questions:**
 RQ1: How do trending songs used in TikTok videos impact top streaming songs on Spotify, from beginning of June through end of September 2026?
